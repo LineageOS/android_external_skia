@@ -169,6 +169,7 @@ cc_genrule {
 cc_library_static {
     name: "libskia_skcms",
     host_supported: true,
+    vendor_available: true,
     sdk_version: "current",
     srcs: [
         ":libskia_skcms_srcs",
